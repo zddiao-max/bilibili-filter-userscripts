@@ -3,6 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      19.1
 // @description  B站首页黑名单、标题关键词与5万播放量过滤；增量处理新卡片并隐藏完整网格项
+// @license      LicenseRef-MITNC-Extended-1.0; https://github.com/zddiao-max/bilibili-filter-userscripts/blob/main/LICENSE
 // @match        *://www.bilibili.com/*
 // @exclude      *://www.bilibili.com/video/*
 // @exclude      *://www.bilibili.com/v/*

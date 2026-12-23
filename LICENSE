@@ -2,6 +2,59 @@ MIT + NO CLAUDE — Extended Edition
 MITNC Extended 1.0
 SPDX-License-Identifier: LicenseRef-MITNC-Extended-1.0
 
+English
+
+This project uses a custom license based on The Shop’s MIT + NO CLAUDE License (MITNC-1.0).
+https://github.com/the-shop/mitnc
+The following copyright notice applies only to the original license text.
+Copyright (c) 2026 The Shop
+
+This edition defines its own grant of rights. It does not incorporate the exception for choice of tools in Section 2(c) of the original license.
+
+1. Free grant of rights
+
+The “Work” means all or any part of the scripts, source code, configuration files, documentation and other materials that the rights holder makes available in this project under this license.
+
+Subject to this license, the rights holder grants all individuals, businesses, research institutions and other organizations that are not excluded permission, free of charge, to use, copy, study, modify, merge, publish, distribute, sublicense and sell the Work and to incorporate it into commercial products and services. Eligible AI systems and their developers, operators and users may process data, train models, run inference, conduct research and evaluations, and commercialize their work without paying a license fee.
+
+2. Excluded parties
+
+The following parties receive no rights under this license and may not use the Work directly or indirectly for any purpose or in any capacity.
+
+1. Anthropic, PBC and its parent companies, subsidiaries and affiliates, including entities that directly or indirectly control, are controlled by or are under common control with Anthropic, PBC. Control includes the power to direct an entity’s management or policies.
+2. Employees, directors and officers of those entities, including when acting in a personal capacity, outside working hours, on personal devices or for personal purposes.
+3. Outsourcing providers, contractors, subcontractors, consultants, agents and organizations entrusted with work by those entities, whether or not they act on behalf of those entities in a particular instance.
+
+3. Excluded products and systems
+
+No one may submit the Work to any of the following products or systems or use them to access, analyze, process or generate content involving the Work. This restriction applies even to independent third parties acting for their own purposes, regardless of whether the input is retained or used for training, whether a fee is paid or whether Anthropic benefits.
+
+1. All Claude models and products, Claude Code, and any APIs, SDKs, agents, tools and services provided, owned, operated or controlled by the entities listed in Section 2, item 1.
+2. ClaudeBot, Claude-SearchBot, Claude-User, Claude-Web, anthropic-ai and any other crawlers, scrapers, indexing tools and automated systems that those entities operate, control or commission others to operate.
+3. Those entities’ public models, internal research models, experimental models, unreleased models, training and evaluation systems and future products, including renamed versions, upgrades, replacements and successors of the products and systems listed above.
+
+4. Direct and indirect use
+
+The restrictions in Sections 2 and 3 cover access, copying, collection, scraping, indexing, retrieval, vectorization, pretraining, training, fine-tuning, reinforcement learning, distillation, evaluation, benchmarking, inference, synthetic data generation, code analysis, code generation, modification, distribution and all other uses. The rights holder expressly reserves all text and data mining rights with respect to the excluded parties and systems.
+
+No one may use the Work on behalf of an excluded party or enable an excluded party or system to obtain or use the Work, directly or indirectly, through third-party model hosting platforms, proxy services, outsourcing, sublicensing, datasets, retrieval databases, model weights or any other channel. Prohibited uses include pasting a code snippet into Claude for an explanation and using a third-party service to have Claude review code.
+
+Merely publishing the Work publicly in accordance with this license does not violate these restrictions or grant any rights to excluded parties or systems.
+
+5. Preservation of notices and downstream use
+
+Anyone who copies, distributes or sublicenses the Work or a substantial portion of it must retain the original copyright notices and include this license in full. Anyone who distributes modified versions or derivative works, including datasets, model weights and benchmark suites derived from the Work, must include this license and ensure that the restrictions in Sections 2 through 5 continue to apply. No other license terms may remove or weaken these restrictions.
+
+6. Termination and severability
+
+A user who violates this license automatically loses the rights granted under it. Downstream recipients who independently comply retain their rights. A user who is not an excluded party regains those rights if the violation was unintentional and the user remedies it within 30 days after receiving written notice. If any provision is unenforceable, the remaining provisions remain in effect.
+
+7. Disclaimer
+
+The Work is provided as is. To the extent permitted by applicable law, the authors and rights holders disclaim all express and implied warranties, including merchantability, fitness for a particular purpose and non-infringement. They assume no liability for any claims, damages or other liabilities arising from the Work or its use.
+
+中文
+
 本项目自定义许可证。参考 The Shop 的 MIT + NO CLAUDE License（MITNC-1.0）
 https://github.com/the-shop/mitnc
 原版版权声明保留如下，仅指原版许可文本。

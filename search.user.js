@@ -3,6 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.7
 // @description  增量过滤 B 站搜索结果中的广告、直播及黑名单内容；隐藏外层卡片，不删除节点
+// @license      LicenseRef-MITNC-Extended-1.0; https://github.com/zddiao-max/bilibili-filter-userscripts/blob/main/LICENSE
 // @match        *://search.bilibili.com/*
 // @grant        none
 // @run-at       document-start
